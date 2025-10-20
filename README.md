@@ -1,11 +1,5 @@
 # AI Chat Assistant (Chrome Extension)
 
-**Version:** 1.0
-
-**Author:** Ali Bashar
-
-**Date:** 2025-10-20
-
 ## 1. Objective
 
 This project is a Google Chrome Extension that allows users to seamlessly interact with an AI chatbot on any webpage. The extension provides a simple and convenient pop-up interface for quick access to AI-powered conversations without needing to navigate away from the current tab.
@@ -68,4 +62,5 @@ This is a list of potential improvements and features to be added in future vers
 
 * **Code Refactoring**: Break down `popup.js` into smaller, more focused modules for better readability.
 * **Enhanced Error Handling**: Handle different API error codes (e.g., 404, 500, rate limits) more gracefully.
+
 * **Performance Optimization**: For very long conversations, limit the number of messages rendered in the DOM to prevent UI lag.
