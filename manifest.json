@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "reCode Chat Assistant",
+  "version": "1.0",
+  "description": "An AI chatbot that allows users to interact with an AI seamlessly on any webpage.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"}
+}
